@@ -31,34 +31,66 @@ Human Users of this application:
 3. Chef
 4. Delivery Driver
 
-Relationship between users:
+Relationship between users
 1. Managers to chefs have one to many relation
 2. Managers to Customers have many to many relation
-3. Agent to seller have one to many relation
+3. Managers to Drivers have one to many relation
+4. Drivers to Customers have many to many relation
+5. Admin to Managers have one to many relation
+6. Admin to Customers have one to many relation
 
 Relationship between Domain and users:
-1. Sellers to property has many to many relation
-2. Buyers to property has many to many relation
-3. Agents to Property has one to many relation
-4. Buyer to appointment has one to many relation
-5. Seller to appointment has one to many relation
-6. Agent to appointment has one to many relation
+1. Manager to Restaurant has one to many relation
+2. Driver to Restaurant has many to many relation
+3. Customers to Restaurant has many to many relation
+4. Chefs to Restaurant has many to one relation
+5. Customers to Orders have one to many relation
+6. Chefs to Orders have one to many relation
+7. Drivers to Orders have one to many relation
+8. Managers to Orders have one to many relation
+9. Customers to Address has many to many relation
 
-Goals for Buyer:
-1. Search listing for properties
-2. Contact Seller/Agent
-3. Request for appointment
 
-Goals for Seller:
-1. Post a property
-2. Reply to prospective buyer
-3. Schedule an appointment
+Goals for Customers:
+1. Search listing for Restaurants
+2. View details of Restaurants
+3. View Menu of Restaurants
+4. Place orders
 
-Goals for Agent:
-1. Post a property on sellers behalf
-2. Schedule an appointment
-3. Contact buyer
+Goals for Chefs:
+1. View all orders
+2. Update Order status
+3. View Menu items and Order items
 
+Goals for Managers:
+1. Add/Remove Drivers and Chefs
+2. Add/Remove Menu items
+3. View Menu items
+4. Accept/Reject Orders
+5. Assign Drivers to Orders
+6. Assign Orders to Chefs
+
+Goals for Drivers:
+1. View Orders
+2. Update delivery status
+3. Accept/Reject order delivery 
+
+Goals of Guest User:
+1. Search for Restaurants
+2. View Restaurant Details
+3. View Menu of Restaurant
+
+Goals of Admin:
+1. Add/Remove Restaurant to listing
+2. Add/Remove Manager
+3. View Restaurant listing
+ 
 Relationship between Domains:
-1. Appointment and people have many to many relation
+1. Address to Orders have one to many relation
 2. Property to appointment has one to many relation
+3. Menu to Menu items have one to many relation
+4. Order to Order items have one to many relation
+5. Order item is a Menu Item
+6. Delivery to Address has one to many relation
+7. Order to Delivery is a one to one relation
+
