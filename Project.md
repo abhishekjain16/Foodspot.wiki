@@ -92,5 +92,5 @@ Relationship between Domains:
 4. Order to Order items have one to many relation
 5. Order item is a Menu Item
 6. Delivery to Address has one to many relation
-7. Order to Delivery is a one to one relation
+7. Order to Delivery is a many to one relation
 
