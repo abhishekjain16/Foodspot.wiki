@@ -1,1 +1,1 @@
-![UML diagram](C:\Users\hp\Downloads\Foodspot(1).jpg)
+![UML Diagram](https://github.com/abhishekjain16/Foodspot/blob/master/Foodspot(1).jpg)
