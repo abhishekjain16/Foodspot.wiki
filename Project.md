@@ -26,7 +26,7 @@ Domain Objects of this project are as follows:
 4. Delivery
 
 Human Users of this application:
-1. Customer
+1. Menu
 2. Restaurant Manager
 3. Chef
 4. Delivery Driver
