@@ -5,28 +5,28 @@ Group Members: Abhishek Jain, Sadaab Ali Gulani, Vivek Nair
 Project Name: Foodspot
 
 Problem Statement: 
-It would be a tiresome task to try out and find the best food joints near you, especially when you are new to a city or travelling. It is also a tough task to set up, manage and grow your restaurant business and reach out to the mass with your food.
+It would be a tiresome task to try out and find the best food joints near you, especially when you are new to a city or traveling. It is also a tough task to set up, manage and grow your restaurant business and reach out to the mass with your food.
 Through this project, we attempt to make life easier for the restaurant owners and hungry food seekers. It is an online portal where people can find the best restaurants nearby and order food. It also allows the restaurant owners to host their restaurants online for wider reach and to manage their business in a better way. These are some of the activities which can be performed on the portal:
 1. Search for best restaurants in an area you desire.
 2. Check different restaurants and its details. Along with images or videos.
 3. Order food online.
 4. Post your restaurant on the website.
-5. Manager can manage(add,delete and update) chefs and their details in your restaurant.
-6. Manager can manage(add,delete and update) delivery drivers and their details in your restaurant.
+5. The manager can manage(add, delete and update) chefs and their details in your restaurant.
+6. The manager can manage(add, delete and update) delivery drivers and their details in your restaurant.
 7. Customers can rate and review the restaurant.
-8. Chef can manage(add,delete and update) menu items on the menu.
+8. The chef can manage(add, delete and update) menu items on the menu.
 9. Chef can check order items.
-10. Driver can view order and update delivery status.
+10. The driver can view order and update delivery status.
  
 
 Domain Objects of this project are as follows:
-1. Customers
+1. Menu
 2. Order
 3. Restaurant
 4. Delivery
 
 Human Users of this application:
-1. Menu
+1. Customers
 2. Restaurant Manager
 3. Chef
 4. Delivery Driver
@@ -39,7 +39,7 @@ Relationship between users
 5. Admin to Managers have one to many relation
 6. Admin to Customers have one to many relation
 
-Relationship between Domain and users:
+The relationship between Domain and users:
 1. Manager to Restaurant has one to many relation
 2. Driver to Restaurant has many to many relation
 3. Customers to Restaurant has many to many relation
