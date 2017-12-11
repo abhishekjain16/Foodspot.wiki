@@ -1,1 +1,1 @@
-Welcome to the Accommodations wiki!
+Welcome to the FoodSpot wiki!
