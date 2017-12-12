@@ -7,7 +7,7 @@ b)  Admin can edit/approve Managers:
 Login (username: admin password: admin) -> Managers -> Click on desired Manager name -> Edit details or check/uncheck Active? to approve manager -> Click on Update Profile.
 
 c) Admin can view drivers:
-Login (username: admin password: admin) -> Managers -> Click on desired Manager name -> View Drivers
+Login (username: admin password: admin) -> Managers -> Click on desired Manager name -> View Drivers for a particular Restaurant
 
 d) Admin can update/activate/deactivate drivers:
 Login (username: admin password: admin) -> Managers -> Click on desired Manager name -> View Drivers -> Click on desired driver's Name -> Update details (and/or) click/unclick on Activate? button -> Click on Update Profile
@@ -52,13 +52,13 @@ q) Admin can view Orders placed by Customers:
 Login (username: admin password: admin) -> Orders
 
 
-2.A user searches for list of domain objects that match a criteria
-Anonymous users/logged in users can search for restaurants in desired location:
-Open foodspot website -> entire desired restaurant name and/or Location -> Click Search
+2.A user searches for list of restaurants that match criteria
+Anonymous users/logged in users can search for restaurants at a desired location:
+Open https://food-spot.herokuapp.com/ -> enter desired restaurant name/Cuisine and/or Location -> Click Search
 
-3.A user views details of a particular domain object listed in the search results.
-Anonymous users/logged in users can search for restaurants in desired location and view details of any particular restaurant:
-Open foodspot website -> entire desired restaurant name and/or Location -> Click Search -> Click on Restaurant Name of any desired restaurant from the list 
+3.A user views details of a restaurants listed in the search results.
+Anonymous users/logged in users can search for restaurants in the desired location and view details of any particular restaurant:
+Open https://food-spot.herokuapp.com/ -> enter desired restaurant name/Cuisine and/or Location -> Click Search -> Click on Restaurant Name of any desired restaurant from the list 
 
 4.A user views all domain objects related to the user.
 
@@ -101,10 +101,10 @@ b) A Manager can view Drivers and Chefs of his Restaurant
 As mentioned in 1i, 1j steps above
 
 
-6.A user related to a domain object
+6.A user related to a domain object - Order
 
 a) A Customer can place an order:
-Follow steps mentioned in 4g -> Click on Add for desired menu-item/s to b ordered -> Click on Checkout -> Fill Address details and Click Complete
+Follow steps mentioned in 4g -> Click on Add for desired menu-item/s to be ordered -> Click on Checkout -> Fill Address details and Click Complete
 
 b) A Customer can view orders placed by him/her: Step 4b
 
@@ -141,7 +141,7 @@ Follow step 4f -> Click on Mark as Delivered
 7) A domain object related to another domain object
 An order contains several Order-items: Follow Step 6a
 
-8) An admin creates a user:
+8) An admin can update a user:
 
 a) Admin can activate a manager: Step 1b
 
